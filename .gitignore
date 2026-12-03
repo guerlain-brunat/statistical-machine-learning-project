@@ -1,1 +1,6 @@
-.DS_Store
+.venv/
+data/
+checkpoints/
+figures/
+.ipynb_checkpoints/
+__pycache__/
